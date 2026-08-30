@@ -1,0 +1,7 @@
+rank,formula,space_group,crystal_system,mu0Ms_T,moment_per_mag_atom_muB,n_mag_sites,nsites,alexandria_id,hull_meV
+1,FeMn2O3,10,monoclinic,2.424,4.354,6,12,agm003210407,9.4
+2,Co2Fe7,69,orthorhombic,2.407,2.426,9,9,agm017420233,3.5
+3,CoFe3,123,tetragonal,2.388,2.403,12,12,agm090121579,4.6
+4,Co2Fe9,2,triclinic,2.385,2.396,11,11,agm011409764,6.4
+5,CoFe4,12,monoclinic,2.384,2.391,10,10,agm008055626,3.9
+6,Co3Fe8,12,monoclinic,2.376,2.386,11,11,agm042368720,2.9

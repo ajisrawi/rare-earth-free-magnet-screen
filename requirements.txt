@@ -1,0 +1,8 @@
+pymatgen>=2024.1
+pandas>=2.0
+pyarrow>=14.0
+matplotlib>=3.8
+ase>=3.22
+requests>=2.31
+torch>=2.0
+chgnet>=0.3

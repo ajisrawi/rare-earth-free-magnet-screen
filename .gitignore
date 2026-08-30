@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+data/
+*.jsonl
+prog_*.json
+state_*.txt
+.ipynb_checkpoints/
+.DS_Store
+*.parquet
+.venv/

@@ -1,0 +1,9 @@
+stage,kept,removed,pct_kept
+input pool,139894,0,100.0
+moments resolved,139894,0,100.0
+thermodynamically stable (Ehull <= 0.05 eV/atom),139894,0,100.0
+ferro/ferrimagnetic order (net moment fraction > 0.5),134679,5215,96.272
+metallic (gap < 0.1 eV),71404,63275,51.042
+uniaxial symmetry (non-cubic),67011,4393,47.901
+mu0*Ms >= 0.8 T,11964,55047,8.552
+not radioactive,10057,1907,7.189

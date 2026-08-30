@@ -1,0 +1,12 @@
+phase,formula,alexandria_id,space_group,sg_matches_target,crystal_system,calc_mu0Ms_T,exp_mu0Ms_T,error_T,rel_err_pct,hull_distance_eV,net_moment_fraction,uniaxial
+bcc Fe,Fe,agm003284891,229,True,cubic,2.196,2.15,0.046,2.1,0.0,1.0,False
+hcp Co,Co,agm002143732,194,True,hexagonal,1.782,1.81,-0.028,-1.6,0.0179,1.0,True
+fcc Ni,Ni,agm003157142,225,True,cubic,0.715,0.61,0.105,17.2,0.0026,1.0,False
+gamma'-Fe4N,Fe4N,agm003193956,221,True,cubic,2.114,1.8,0.314,17.5,0.0178,1.0,False
+tau-MnAl,AlMn,agm002134932,123,True,tetragonal,1.024,0.8,0.224,28.0,0.0,0.952,True
+MnBi,BiMn,agm005232254,194,True,hexagonal,0.888,0.78,0.108,13.8,0.2088,0.888,True
+L1_0 FePt,FePt,agm014152120,10,False,monoclinic,1.365,1.43,-0.065,-4.5,0.0,1.0,True
+L1_0 FeNi,FeNi,agm002150433,123,True,tetragonal,1.621,1.6,0.021,1.3,0.0,1.0,True
+SmCo5,Co5Sm,agm005451917,191,True,hexagonal,0.964,1.07,-0.106,-9.9,0.0186,0.935,True
+Nd2Fe14B,BFe14Nd2,agm005252403,136,True,tetragonal,1.572,1.61,-0.038,-2.3,0.0002,0.956,True
+Sm2Co17,Co17Sm2,agm005529542,166,True,trigonal,1.195,1.25,-0.055,-4.4,0.0,0.962,True

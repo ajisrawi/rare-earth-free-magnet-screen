@@ -1,0 +1,13 @@
+rank,file,formula,alexandria_id,space_group,crystal_system,mu0Ms_T,BHmax_theor_kJ_m3,hull_distance_eV,nsites
+1,01_Fe8N_sg139.cif,Fe8N,agm003267903,139,tetragonal,2.241,999.2,0.0039,9
+2,02_CoFe3_sg166.cif,CoFe3,agm003190553,166,trigonal,2.339,1088.8,0.0168,4
+3,03_Co2FeMn_sg123.cif,Co2FeMn,agm004222961,123,tetragonal,2.24,998.0,0.0044,4
+4,04_Co8Fe7Ge_sg166.cif,Co8Fe7Ge,agm060276148,166,trigonal,2.085,865.0,0.0003,16
+5,05_AlFe11_sg164.cif,AlFe11,agm066111783,164,trigonal,2.084,863.7,0.0126,12
+6,06_LiMn3O4_sg139.cif,LiMn3O4,agm006035571,139,tetragonal,1.972,773.3,0.0047,8
+7,07_Fe19Mo_sg123.cif,Fe19Mo,agm054487516,123,tetragonal,2.073,854.9,0.011,20
+8,08_Fe8H_sg139.cif,Fe8H,agm006499361,139,tetragonal,2.251,1007.9,0.0284,9
+9,09_Fe13O14_sg148.cif,Fe13O14,agm003234573,148,trigonal,2.171,937.4,0.0285,27
+10,10_Fe19Ga_sg123.cif,Fe19Ga,agm053344887,123,tetragonal,2.14,911.0,0.0124,20
+11,11_Fe15Ge_sg123.cif,Fe15Ge,agm043873764,123,tetragonal,2.089,867.8,0.0082,16
+12,12_AlFe8_sg164.cif,AlFe8,agm014756529,164,trigonal,1.981,780.9,0.0105,9
